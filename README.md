@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # POV — Place of Views
 
 **POV (Place of Views)** is a Python + Streamlit movie ticket booking web application that scrapes **live BookMyShow** movies, showtimes, and real-time seat layouts, maps every seat into a **3D WebGL Cinema Auditorium (Three.js)**, and lets you preview the exact **eye-level Point of View (POV)** from any seat you choose before confirming your booking.
@@ -112,3 +113,6 @@ Includes:
 
 ## Disclaimer
 Real-time movie listings, showtimes, pricing, and seat availability are fetched from BookMyShow for preview and seat-perspective visualization. Official ticket payment and issuance take place directly on BookMyShow via the provided **Pay Official on BookMyShow ↗** link.
+=======
+# Python_Project
+>>>>>>> 3a7f476f0ff98bbf51a0aac96601a26f4d81f9cc
